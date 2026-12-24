@@ -34,7 +34,12 @@ There are almost 800 original sentences. In tests of 240 made-up birth dates ove
 
 ## Make your own
 
-1. Click **Use this template** on GitHub, then clone your copy.
+1. Get the project. Click **Code**, then **Download ZIP**, on GitHub, or clone it:
+
+   ```bash
+   git clone https://github.com/kaity02/korean-daily-fortune.git
+   ```
+
 2. Copy `include/personal.example.h` to `include/personal.h`:
 
    ```bash
