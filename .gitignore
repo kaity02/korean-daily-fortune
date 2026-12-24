@@ -1,0 +1,14 @@
+# Private to you: never share these
+include/personal*
+!include/personal.example.h
+secrets*.ini
+!secrets.example.ini
+
+# Made by the tools
+.pio/
+.vscode/
+preview/
+backup/
+*.bin
+.DS_Store
+__pycache__/
