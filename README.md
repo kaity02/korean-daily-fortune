@@ -1,6 +1,6 @@
-# Korean daily fortune display
+# Korean daily fortune display 🇰🇷
 
-오늘의 운세 · A small touch display that paints a new Korean fortune every day, worked out on the board itself from one person's birth date. It combines 사주 (the four pillars), the moon's sign and numerology. There is no account, no subscription and no AI service.
+A small touch display that paints a new Korean fortune every day, worked out on the board itself from one person's birth date. It combines 사주 (the four pillars), the moon's sign and numerology. This started as a small gift for my relatives, and became a much bigger project than I had expected!
 
 ![The eight reading screens](docs/screens.png)
 
